@@ -23,3 +23,5 @@ pool
   .connect()
   .then(() => console.log("🟢 Conectado ao banco de dados!"))
   .catch((err) => console.error("🔴 Erro ao conectar no banco:", err));
+
+
